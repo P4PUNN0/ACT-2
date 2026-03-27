@@ -11,7 +11,6 @@ EXTENSIONES = {
     "Videos": [".mp4", ".mkv", ".mov"],
     "Comprimidos": [".zip", ".rar"]
 }
-
 def organizar():
     # Crear el directorio si no existe (para pruebas)
     if not os.path.exists(directorio_a_organizar):
@@ -52,3 +51,4 @@ def organizar():
 if __name__ == "__main__":
     organizar()
     print("\n¡Automatización terminada!")
+    
