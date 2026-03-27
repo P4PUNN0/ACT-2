@@ -1,26 +1,33 @@
-#  File Organizer Automator
+# 📂 File Organizer Automator
 
-Este es un script de Python diseñado para la **automatización de la limpieza de carpetas**. Clasifica archivos de forma inteligente según su extensión y los organiza en subdirectorios específicos, ideal para mantener tus carpetas de trabajo o descargas impecables.
+**File Organizer Automator** es un script de Python diseñado para la **limpieza inteligente de directorios**. Clasifica archivos automáticamente según su extensión y los organiza en subdirectorios específicos, ideal para mantener tus carpetas de descargas o de trabajo impecables.
 
 ---
 
-## Características
+## ✨ Características
 
-* **Organización por Categorías:** Clasifica imágenes, documentos, videos y comprimidos.
-* **Gestión Automática:** Crea las subcarpetas de destino si no existen.
-* **Filtro de Directorios:** Ignora carpetas existentes para evitar errores de movimiento.
-* **Feedback Visual:** Notificaciones en consola con iconos para saber qué archivos fueron procesados.
+* **Organización por Categorías:** Clasifica imágenes, documentos, videos y archivos comprimidos.
+* **Gestión Inteligente:** Crea las subcarpetas de destino automáticamente si no existen.
+* **Seguridad:** Ignora carpetas existentes para evitar bucles o errores de movimiento.
+* **Feedback Visual:** Notificaciones en consola con iconos para monitorear el progreso.
 
-##  Requisitos
+---
+
+## 🛠️ Requisitos
 
 * **Python 3.x**
-* Librerías estándar: `os`, `shutil` (incluidas en la instalación base de Python).
+* **Librerías estándar:** `os`, `shutil` (no requieren instalación adicional).
 
-## Configuración y Uso
+---
 
-1. **Definir la ruta:** Edita la variable `directorio_a_organizar` en el código con la ruta que deseas limpiar:
-   ```python
-   directorio_a_organizar = "automatizacion02-gh-pages/assets"
+## 🚀 Configuración y Uso
+
+### 1. Definir la ruta
+Abre el archivo `app.py` y edita la variable `directorio_a_organizar` con la ruta de la carpeta que deseas limpiar:
+
+```python
+# Ejemplo de configuración
+directorio_a_organizar = "automatizacion02-gh-pages/assets"
 
 ### Categorías Soportadas
 - **Imágenes**: `.jpg`, `.jpeg`, `.png`, `.gif`
