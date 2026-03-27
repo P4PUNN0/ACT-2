@@ -2,7 +2,7 @@
 
 **File Organizer Automator** es un script de Python diseñado para la **limpieza inteligente de directorios**. Clasifica archivos automáticamente según su extensión y los organiza en subdirectorios específicos, ideal para mantener tus carpetas de descargas o de trabajo impecables.
 
----
+----
 
 ## ✨ Características
 
@@ -11,14 +11,14 @@
 * **Seguridad:** Ignora carpetas existentes para evitar bucles o errores de movimiento.
 * **Feedback Visual:** Notificaciones en consola con iconos para monitorear el progreso.
 
----
+----
 
 ## 🛠️ Requisitos
 
 * **Python 3.x**
 * **Librerías estándar:** `os`, `shutil` (no requieren instalación adicional).
 
----
+----
 
 ## 🚀 Configuración y Uso
 
